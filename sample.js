@@ -1,0 +1,32 @@
+/* Clase inventada. Las caras son modelos de Unsplash: no son alumnos ni usan FOOR. */
+const SAMPLE=[
+['Lucía R.',9,'Coordinar','Redactar','L3 L4 M3 M4 X3 X4 J2 J3 J4',0,'lucia','Ordeno el caos en una tarde','Excel, Notion'],
+['Pablo G.',6,'Presentar','Diseñar','L1 M1 X1 J1 V1 V2',0,'pablo','Dame un micro y cinco minutos','Canva, PowerPoint'],
+['Marta S.',8,'Buscar información','Redactar','L3 M3 M4 X3 J3 J4',0,'marta','Encuentro la fuente que falta','Zotero, Word'],
+['Hugo D.',7,'Datos','Buscar información','L4 M4 X4 J4',0,'hugo','Si hay números, me los quedo','Excel, SPSS'],
+['Elena P.',9,'Redactar','Coordinar','M1 M2 J1 J2 V1 V2',0,'elena','Reescribo hasta que se entiende','Word, Zotero'],
+['Adrián M.',5,'Presentar','Coordinar','X3 X4 J3 J4 V3',0,'adrian','Presento sin mirar el papel','PowerPoint'],
+['Nadia V.',8,'Diseñar','Presentar','L1 L2 M1 M2 J1 J2',0,'nadia','Hago que se entienda de un vistazo','Figma, Canva'],
+['Iker B.',7,'Datos','Redactar','L3 L4 X3 X4 V3',0,'iker','Tablas limpias, cero dramas','Excel, R'],
+['Greta W.',7,'Buscar información','Presentar','L1 M1 X1 J1 V1',1,'greta','De Leipzig, este curso en Málaga','Zotero, Miro'],
+['Noa F.',6,'Redactar','Buscar información','L1 X1 J1 V1 V2',0,'noa','Escribo mejor antes de las doce','Word, Notion'],
+['Samuel T.',7,'Coordinar','Datos','L4 M4 X4 J4 V3',0,'samuel','Reparto tareas y traigo café','Trello, Excel'],
+['Irene C.',9,'Datos','Buscar información','M1 M2 X1 X2 J1 J2',0,'irene','Pregunto dos veces, calculo una','SPSS, Excel'],
+['Bruno L.',5,'Diseñar','Presentar','X3 X4 J3 V3 V4',0,'bruno','Si es feo, lo arreglo','Photoshop, Canva'],
+['Matteo N.',7,'Presentar','Diseñar','L3 L4 M4 X4 J4 V3',1,'matteo','De Bolonia, hablo con las manos','PowerPoint, CapCut'],
+['Alba J.',8,'Coordinar','Redactar','L1 L2 M1 J1 V1',0,'alba','Llego con el índice hecho','Notion, Word'],
+['Diego H.',6,'Buscar información','Datos','L1 M1 X1 X2 V1 V2',0,'diego','Biblioteca, mochila y a buscar','Zotero, Excel'],
+['Sara O.',8,'Redactar','Diseñar','L4 M4 X4 J3 J4',0,'sara','Corrijo comas en sueños','Word, Canva'],
+['Tomás A.',8,'Presentar','Buscar información','M3 M4 X3 J3 J4',0,'tomas','Convierto datos en una historia','PowerPoint'],
+['Claire B.',7,'Redactar','Diseñar','L4 M4 X4 J4 V3',1,'claire','De Lyon, tomo notas de todo','Notion, Figma'],
+['Raúl E.',5,'Buscar información','Datos','L3 X3 X4 J3 J4 V3',0,'raul','Leo la letra pequeña','Excel, Python'],
+['Nerea K.',8,'Diseñar','Coordinar','L3 M3 M4 X3 J3',0,'nerea','Un esquema vale por diez folios','Figma, Miro'],
+['Leo Z.',6,'Coordinar','Presentar','L1 X1 J2 V1 V2',0,'leo','Nadie se queda sin turno','Trello, CapCut'],
+['Julia Q.',7,'Diseñar','Presentar','L4 M3 M4 X4 J4',0,'julia','Colores, tipografías y calma','Illustrator'],
+['Omar I.',9,'Buscar información','Datos','L1 L2 M2 J1 J2',0,'omar','Voy a la fuente original','Zotero, SPSS'],
+['Vera U.',5,'Redactar','Coordinar','M4 X3 X4 J3 V3 V4',0,'vera','Primer borrador en un día','Word, Canva'],
+['Nils H.',6,'Datos','Presentar','L1 M1 X1 V1 V2',1,'nils','De Uppsala, me gustan los gráficos','R, Excel'],
+['Paula Y.',8,'Datos','Redactar','L3 L4 M3 M4 J4 X3',0,'paula','Compruebo cada cifra','Excel, Word'],
+['Aitor X.',7,'Buscar información','Coordinar','L4 X4 J4 V3 M4',0,'aitor','Encuentro el informe perdido','Notion, Excel']
+].map((r,i)=>({id:'e'+i,name:r[0],hrs:r[1]-3,roles:[r[2],r[3]],av:mask(r[4]),ex:!!r[5],img:'img/'+r[6]+'.webp',bio:r[7],pr:r[8].split(', ')}));
+const CREDITS=[["Nolan Manning", "Ll9YOG20UFI"], ["Nicolas Horn", "MTZTGvDsHFY"], ["Irene Strong", "-FOUPtqP-mY"], ["Josias Garibay", "rifCUO-4X8k"], ["Luca Nicoletti", "dzbSQkqZzUw"], ["Nicolas Horn", "ARBQCe2GrjQ"], ["Elyas Pasban", "LYMhzc90SxA"], ["Irene Strong", "TMt3JGoVlng"], ["Michael Mims", "fWWiaDox0BU"], ["HamZa NOUASRIA", "JVlopd5jXns"], ["Yingchou Han", "IJrIeCs3D4g"], ["Wout Vanacker", "DflWrcx9AmI"], ["Elizeu Dias", "2EGNqazbAMk"], ["Daniel Capelani", "gRslJX1S4h0"], ["Vitaly Gariev", "zkukqMAgiUM"], ["Impress Bashyal", "_zcd3GxArvM"], ["Oluwaseyi Akinlolu", "dPQBwZ6d-NU"], ["Vicky Hladynets", "_gDoyVv5F4c"], ["Meg Wagener", "M7fbJyBuAag"], ["Akshar Dave", "gFCAkq8_V2Y"], ["Halil Ibrahim Cetinkaya", "WzGC8xSyqfg"], ["Laura Nyhuis", "7VJBRc4SHBY"], ["Zulfugar Karimov", "brVPC2Zp1tw"], ["Mubarak Showole", "Ve7xjKImd28"], ["Zulfugar Karimov", "GhhfcTGBnZY"], ["sergey mikheev", "H982yXJ7vOk"], ["Blessing Olarewaju", "78akGVck7EY"], ["Juan Encalada", "WC7KIHo13Fc"], ["Frames For Your Heart", "39ADE4JfsVg"], ["Esteban Bonilla", "ZTKVUNgnmW8"], ["Toa Heftiba", "l_ExpFwwOEg"], ["Queensland, Australia", "-RwR1l1w638"], ["JESHOOTS.COM", "eCktzGjC-iU"], ["Nathan Dumlao", "McztPB7Uqx8"], ["Priscilla Du Preez", "FSLWtjqMa0c"], ["TJ Dragotta", "Gl0jBJJTDWs"], ["Vitaly Gariev", "vuFwCFz1nj0"]];
